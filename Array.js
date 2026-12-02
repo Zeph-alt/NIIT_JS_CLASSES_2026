@@ -82,5 +82,7 @@ const available = products.filter(p => p.inStock)
 const results = products.filter(p => p.name.toLowerCase().includes(search.toLowerCase()))
 
 console.log(available)
-console.log(cheap)=
+console.log(cheap)
 console.log(results)
+
+console.log("this is me testing git!!!")
